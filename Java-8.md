@@ -1,6 +1,6 @@
 ### Java 8 new functions
 * LAMBDA
-* Stream
+* Stream API
 * Optional
 * String.join
 * Default in Interface
