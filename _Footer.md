@@ -1,1 +1,1 @@
-© 2017 kiriumi
+&copy; 2017 kiriumi
