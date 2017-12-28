@@ -53,6 +53,32 @@
 ## Stream API
 * for文をObject指向（メッセージング）で実施するための手法
 
+allMatch(Predicate)：boolean：すべての要素が条件に一致するか
+anyMatch(Predicate)：boolean：いずれかの要素が条件に一致するか
+collect(Collector)：要素を集めた配列？
+concat(Stream, Stream)：引数のStreamを連結したStreamを返す
+count()：要素数を返す
+distinct()：重複した要素を除く
+filter(Predicate)：条件を満たす要素のみ残す
+findAny()：？
+findFirst()：条件を満たす？
+flatMap(Function, Stream)：要素の値を置換する
+forEach(Consumer)：for文を実施
+forEachOrdered(Consumer)：forEach → ソート
+generate(Supplier)：Streamを作成する
+iterator(T, UnaryOperator)：
+limit(long)：指定した要素数に切詰めたStreamを返す
+map(Function)：要素の値を置き換える
+max(Comparator)：最大の要素を返す
+min(Comparator)：最小の要素を返す
+moneMatch(Predicate)：条件を満たす要素が存在しないかチェック
+peek(Consumer)：Streamをまんま返す＋指定のConsumerを実施
+reduce(BinaryOperator)：要素を減らす？
+skip(long)：指定した数の要素を破棄し、残りの要素のStreamを返す
+sorted()：指定のソートを行ったStreamを返す
+sorted(Comparator)：指定のソートを行ったStreamを返す
+
+
 ## Optional
 * Null安全の実現（Nullをコンパイルエラーで発見する）
 
