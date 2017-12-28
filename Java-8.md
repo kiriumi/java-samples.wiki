@@ -4,7 +4,7 @@
 <table>
   <tr>
     <td>Consumer</td>
-    <td>void accept()</td>
+    <td>void accept(T)</td>
     <td>T -> </td>
   </tr>
   <tr>
